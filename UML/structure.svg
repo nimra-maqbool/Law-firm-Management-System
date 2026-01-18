@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="980px" preserveAspectRatio="none" style="width:1451px;height:980px;background:#FFFFFF;" version="1.1" viewBox="0 0 1451 980" width="1451.2px" zoomAndPan="magnify"><defs/><g><!--MD5=[815249f79c2c08157ac02b3106e03757]
+cluster Database--><g id="cluster_Database"><rect height="516.2" rx="1" ry="1" style="stroke:#181818;stroke-width:0.4000000000000001;fill:none;" width="407.2" x="873.8" y="461.6"/><path d="M903.8,461.6 L903.8,465.8438 L899.8,469.8438 L873.8,469.8438 " fill="none" style="stroke:#181818;stroke-width:0.4000000000000001;"/><text fill="#000000" font-family="sans-serif" font-size="5.6" font-weight="bold" lengthAdjust="spacing" textLength="26" x="875" y="467.8133">Database</text></g><!--MD5=[9e5f7531692f7119c750a70556ea3adc]
+cluster user-management--><g id="cluster_user-management"><rect height="424.6" rx="1" ry="1" style="stroke:#181818;stroke-width:0.4000000000000001;fill:none;" width="618.8" x="510.6" y="2.8"/><path d="M565.4,2.8 L565.4,7.0438 L561.4,11.0438 L510.6,11.0438 " fill="none" style="stroke:#181818;stroke-width:0.4000000000000001;"/><text fill="#000000" font-family="sans-serif" font-size="5.6" font-weight="bold" lengthAdjust="spacing" textLength="50.8" x="511.8" y="9.0133">user-management</text></g><!--MD5=[ae75940e5614ce0cec27c6123d4d432c]
+cluster menus--><g id="cluster_menus"><rect height="110.4" rx="1" ry="1" style="stroke:#181818;stroke-width:0.4000000000000001;fill:none;" width="268" x="814.2" y="20.4"/><path d="M837,20.4 L837,24.6438 L833,28.6438 L814.2,28.6438 " fill="none" style="stroke:#181818;stroke-width:0.4000000000000001;"/><text fill="#000000" font-family="sans-serif" font-size="5.6" font-weight="bold" lengthAdjust="spacing" textLength="18.8" x="815.4" y="26.6133">menus</text></g><!--MD5=[69457a02ffc60a97a2b9a073ecedddce]
+cluster user-functions--><g id="cluster_user-functions"><rect height="276.8" rx="1" ry="1" style="stroke:#181818;stroke-width:0.4000000000000001;fill:none;" width="594.4" x="520.2" y="141"/><path d="M565.4,141 L565.4,145.2438 L561.4,149.2438 L520.2,149.2438 " fill="none" style="stroke:#181818;stroke-width:0.4000000000000001;"/><text fill="#000000" font-family="sans-serif" font-size="5.6" font-weight="bold" lengthAdjust="spacing" textLength="41.2" x="521.4" y="147.2133">user-functions</text></g><!--MD5=[f65cd647be87bd50fafbc5b77317e326]
+cluster caseFile--><g id="cluster_caseFile"><rect height="145.6" rx="1" ry="1" style="stroke:#181818;stroke-width:0.4000000000000001;fill:none;" width="221.2" x="643" y="437"/><path d="M670.6,437 L670.6,441.2438 L666.6,445.2438 L643,445.2438 " fill="none" style="stroke:#181818;stroke-width:0.4000000000000001;"/><text fill="#000000" font-family="sans-serif" font-size="5.6" font-weight="bold" lengthAdjust="spacing" textLength="23.6" x="644.2" y="443.2133">caseFile</text></g><!--MD5=[000781c386d566a9e1e4ee67b7ccd164]
+class DbCredentials--><g id="elem_DbCredentials"><rect codeLine="21" fill="#F1F1F1" height="75.55" id="DbCredentials" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="98.8" x="1170.4" y="476"/><ellipse cx="1200.1" cy="482.4" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M1200.9,481 Q1200.9813,480.8 1201.075,480.7 Q1201.1688,480.6 1201.275,480.6 Q1201.4625,480.6 1201.5813,480.7125 Q1201.7,480.825 1201.7,481.0875 L1201.7,481.7125 Q1201.7,481.975 1201.5875,482.0875 Q1201.475,482.2 1201.3,482.2 Q1201.1438,482.2 1201.0438,482.1313 Q1200.9438,482.0625 1200.9,481.8813 Q1200.8813,481.7563 1200.8125,481.6875 Q1200.6875,481.5563 1200.4625,481.4813 Q1200.2375,481.4 1200.0125,481.4 Q1199.7313,481.4 1199.4938,481.5125 Q1199.2625,481.625 1199.0813,481.875 Q1198.9,482.125 1198.9,482.4688 L1198.9,482.8375 Q1198.9,483.25 1199.2375,483.525 Q1199.575,483.8 1200.175,483.8 Q1200.5313,483.8 1200.7813,483.7188 Q1200.925,483.675 1201.0875,483.5313 Q1201.1938,483.45 1201.25,483.425 Q1201.3063,483.4 1201.375,483.4 Q1201.5063,483.4 1201.6,483.5063 Q1201.7,483.6063 1201.7,483.75 Q1201.7,483.8875 1201.5625,484.05 Q1201.3625,484.2875 1201.0438,484.4188 Q1200.625,484.6 1200.1125,484.6 Q1199.5125,484.6 1199.0313,484.3625 Q1198.6438,484.175 1198.3688,483.7688 Q1198.1,483.3625 1198.1,482.8813 L1198.1,482.4438 Q1198.1,481.9438 1198.3375,481.5063 Q1198.5813,481.0688 1199,480.8375 Q1199.425,480.6 1199.9,480.6 Q1200.1875,480.6 1200.4375,480.7 Q1200.6875,480.8 1200.9,481 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="36" x="1208.3" y="484.6914">DbCredentials</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="1170.8" x2="1268.8" y1="488.8" y2="488.8"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46.8" x="1172.8" y="496.2133">+hostname : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="47.2" x="1172.8" y="503.257">+username : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46" x="1172.8" y="510.3008">+password : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="47.2" x="1172.8" y="517.3445">+database :  string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="24" x="1172.8" y="524.3883">+port : int</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="1170.8" x2="1268.8" y1="527.2188" y2="527.2188"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="43.2" x="1172.8" y="534.632">+DbCredentials()</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="94" x="1172.8" y="541.6758">+DbCredentials (&amp;db: DbCredentials)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="38.4" x="1172.8" y="548.7195">+display(): void</text></g><!--MD5=[908386ed5410ce6ab2f15f3d9dcaf6ff]
+class DatabaseHandler--><g id="elem_DatabaseHandler"><rect codeLine="33" fill="#F1F1F1" height="371.3875" id="DatabaseHandler" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="394" x="880.4" y="600.2"/><ellipse cx="1053.7" cy="606.6" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M1054.5,605.2 Q1054.5813,605 1054.675,604.9 Q1054.7688,604.8 1054.875,604.8 Q1055.0625,604.8 1055.1813,604.9125 Q1055.3,605.025 1055.3,605.2875 L1055.3,605.9125 Q1055.3,606.175 1055.1875,606.2875 Q1055.075,606.4 1054.9,606.4 Q1054.7438,606.4 1054.6438,606.3313 Q1054.5438,606.2625 1054.5,606.0813 Q1054.4813,605.9563 1054.4125,605.8875 Q1054.2875,605.7563 1054.0625,605.6813 Q1053.8375,605.6 1053.6125,605.6 Q1053.3313,605.6 1053.0938,605.7125 Q1052.8625,605.825 1052.6813,606.075 Q1052.5,606.325 1052.5,606.6688 L1052.5,607.0375 Q1052.5,607.45 1052.8375,607.725 Q1053.175,608 1053.775,608 Q1054.1313,608 1054.3813,607.9188 Q1054.525,607.875 1054.6875,607.7313 Q1054.7938,607.65 1054.85,607.625 Q1054.9063,607.6 1054.975,607.6 Q1055.1063,607.6 1055.2,607.7063 Q1055.3,607.8063 1055.3,607.95 Q1055.3,608.0875 1055.1625,608.25 Q1054.9625,608.4875 1054.6438,608.6188 Q1054.225,608.8 1053.7125,608.8 Q1053.1125,608.8 1052.6313,608.5625 Q1052.2438,608.375 1051.9688,607.9688 Q1051.7,607.5625 1051.7,607.0813 L1051.7,606.6438 Q1051.7,606.1438 1051.9375,605.7063 Q1052.1813,605.2688 1052.6,605.0375 Q1053.025,604.8 1053.5,604.8 Q1053.7875,604.8 1054.0375,604.9 Q1054.2875,605 1054.5,605.2 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="44" x="1061.9" y="608.8914">DatabaseHandler</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="880.8" x2="1274" y1="613" y2="613"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="54" x="882.8" y="620.4133">-*connection: MYSQL</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="48.8" x="882.8" y="627.457">-*res: MYSQL_RES</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="50" x="882.8" y="634.5008">-row: MYSQL_ROW</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="87.2" x="882.8" y="641.5445">-*instance: static DatabaseHandler</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="37.2" x="882.8" y="648.5883">-friend MYSQL</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70" x="882.8" y="655.632">+credentials: DbCredentials</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="880.8" x2="1274" y1="658.4625" y2="658.4625"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="51.6" x="882.8" y="665.8758">-DatabaseHandler();</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="108.4" x="882.8" y="672.9195">+createInstance(): static *DatabaseHandler</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="63.6" x="882.8" y="679.9633">+makeConnection(): bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="104.8" x="882.8" y="687.007">+setCredentials(&amp;cr: DbCredentials): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="62.8" x="882.8" y="694.0508">+closeConnection(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="88.4" x="882.8" y="701.0945">+getLawFirmInfo(lawFirmInfo &amp;info)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="106.8" x="882.8" y="708.1383">+editLawFirmInfo(&amp;info: LawFirmInfo): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="115.6" x="882.8" y="715.182">+checkTableIsEmpty(tableName: string) : bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="117.2" x="882.8" y="722.2258">+deleteAllDataInTable(tableName: string): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46" x="882.8" y="729.2695">+reconnect(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="116.4" x="882.8" y="736.3133">+executeQuery(&amp;query: string): MYSQL_RES*</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="142.8" x="882.8" y="743.357">+executeQuery(&amp;query: string, &amp;res: MYSQL_RES): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="194.8" x="882.8" y="750.4008">+checkUserNameAndPassword(&amp;email: const string, &amp;pwd: const string): bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="185.2" x="882.8" y="757.4445">+getUserNameAndRole(&amp;name : string, &amp;role string, &amp;email : string) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="114.4" x="882.8" y="764.4883">+checkUserExists(&amp;email : const string) : bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="189.2" x="882.8" y="771.532">+checkUserWithRoleExists (&amp;email : const string, &amp;role : const string) : bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="306.4" x="882.8" y="778.5758">+updateUsersTable(&amp;columnToUpdate : const string, &amp;newDataForColumn: const string, &amp;whereEmail : const string): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="97.2" x="882.8" y="785.6195">+deleteUser(&amp;email: const string): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="273.2" x="882.8" y="792.6633">+addNewUser(&amp;name : const string, &amp;password : const string, &amp;email : const string, &amp;role : const string): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="120" x="882.8" y="799.707">+newCase(CaseFileAttributes &amp;details): long int</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="229.2" x="882.8" y="806.7508">+editCaseData(const string &amp;columnToEdit, const string &amp;newData, long caseNumber):void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="242.8" x="882.8" y="813.7945">+updateCaseData(&amp;columnToEdit : cosnt string, &amp;newData : const string, caseNumber : long int)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="183.2" x="882.8" y="820.8383">+updateCaseStatus(const string &amp;caseStatus, long int caseNumber):void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="189.2" x="882.8" y="827.882">+assignCaseToALawyer(const string &amp;lawyerName, long caseNumber):void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="209.2" x="882.8" y="834.9258">+setNewCourseOfAction(const string &amp;nextCourseOfAction, long caseNumber):void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="113.6" x="882.8" y="841.9695">+checkCaseExists(long int caseNumber):bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="191.6" x="882.8" y="849.0133">+getCaseFileInfo(caseNumber : int, &amp;caseDetails : CaseFileAttributes) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="198.4" x="882.8" y="856.057">+getDataForOneColumn(&amp;column : const string, caseNumber : long int) : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="169.6" x="882.8" y="863.1008">+displayCasesForAParticularLawyer(&amp;lawEmail : const string) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70" x="882.8" y="870.1445">+listUpcomingCases() : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="146" x="882.8" y="877.1883">+listCasesByDepartment(&amp;department: const string) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="315.2" x="882.8" y="884.232">+getEmailServerCredentials(string &amp;hostname, string &amp;sendersEmail, string &amp;password, string &amp;senderName, int &amp;port) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="389.2" x="882.8" y="891.2758">+setEmailServerCredentials(const string &amp;hostname, const string &amp;sendersEmail, const string &amp;password,const string &amp;senderName, const int &amp;port) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="139.2" x="882.8" y="898.3195">+displayAvailableSlots(const string &amp;lawyerEmail) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="117.6" x="882.8" y="905.3633">+checkSlotAvailable(const string &amp;slotId) : bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="295.2" x="882.8" y="912.407">+bookSlot(const string &amp;slotID, const string&amp; clientEmail, const string &amp;clientName, const string &amp;caseNumber) : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="291.6" x="882.8" y="919.4508">+getAppointmentDetails(const string &amp;appointmentNumber, string &amp;startTime,  string &amp;endTime, string &amp;date ) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="99.2" x="882.8" y="926.4945">+displayUpcomingAppointments() : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="160" x="882.8" y="933.5383">+displayUpcomingAppointments(const string &amp;lawyerEmail):void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="147.2" x="882.8" y="940.582">+getClientEmail(const string &amp;appointmentNumber) : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="153.2" x="882.8" y="947.6258">+deleteAppointment(const string &amp;appointmentNumber): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="50.8" x="882.8" y="954.6695">+displaySlots(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="50.8" x="882.8" y="961.7133">+createSlots() : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="47.6" x="882.8" y="968.757">+deleteSlot() : void</text></g><!--MD5=[f0268dd29ee89052933f031546cb1cab]
+class Menu--><g id="elem_Menu"><rect codeLine="110" fill="#F1F1F1" height="89.6375" id="Menu" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="254.8" x="820.8" y="34.8"/><ellipse cx="939.5" cy="41.2" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M940.3,39.8 Q940.3813,39.6 940.475,39.5 Q940.5688,39.4 940.675,39.4 Q940.8625,39.4 940.9813,39.5125 Q941.1,39.625 941.1,39.8875 L941.1,40.5125 Q941.1,40.775 940.9875,40.8875 Q940.875,41 940.7,41 Q940.5438,41 940.4438,40.9313 Q940.3438,40.8625 940.3,40.6813 Q940.2813,40.5563 940.2125,40.4875 Q940.0875,40.3563 939.8625,40.2813 Q939.6375,40.2 939.4125,40.2 Q939.1313,40.2 938.8938,40.3125 Q938.6625,40.425 938.4813,40.675 Q938.3,40.925 938.3,41.2688 L938.3,41.6375 Q938.3,42.05 938.6375,42.325 Q938.975,42.6 939.575,42.6 Q939.9313,42.6 940.1813,42.5188 Q940.325,42.475 940.4875,42.3313 Q940.5938,42.25 940.65,42.225 Q940.7063,42.2 940.775,42.2 Q940.9063,42.2 941,42.3063 Q941.1,42.4063 941.1,42.55 Q941.1,42.6875 940.9625,42.85 Q940.7625,43.0875 940.4438,43.2188 Q940.025,43.4 939.5125,43.4 Q938.9125,43.4 938.4313,43.1625 Q938.0438,42.975 937.7688,42.5688 Q937.5,42.1625 937.5,41.6813 L937.5,41.2438 Q937.5,40.7438 937.7375,40.3063 Q937.9813,39.8688 938.4,39.6375 Q938.825,39.4 939.3,39.4 Q939.5875,39.4 939.8375,39.5 Q940.0875,39.6 940.3,39.8 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="14" x="947.7" y="43.4914">Menu</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="821.2" x2="1075.2" y1="47.6" y2="47.6"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="59.2" x="823.2" y="55.0133">-role,name,email: string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70.4" x="823.2" y="62.057">-*handler: DatabaseHandler</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="821.2" x2="1075.2" y1="64.8875" y2="64.8875"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="125.6" x="823.2" y="72.3008">+Menu(*db: DatabaseHandler, &amp;role: const string)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="250" x="823.2" y="79.3445">+Menu(*db: DatabaseHandler, &amp;nRole: const string, &amp;email: const string, &amp;name: const string): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="128.4" x="823.2" y="86.3883">+clerkMenu(&amp;clerkFunctions: ClerkFunctions): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="138" x="823.2" y="93.432">+receptionistMenu(&amp;recp: ReceptionistFunctions): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="110.8" x="823.2" y="100.4758">+adminMenu(*admin: AdminFunctions): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="116.4" x="823.2" y="107.5195">+lawyerMenu(&amp;lawyer: LawyerFunctions): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="107.2" x="823.2" y="114.5633">+managerMenu(&amp;manager: Manager):void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="55.6" x="823.2" y="121.607">+menuSelector(): void</text></g><!--MD5=[f0b28e8a14677c96b4cb67cc914b7761]
+class AdminFunctions--><g id="elem_AdminFunctions"><rect codeLine="137" fill="#F1F1F1" height="75.55" id="AdminFunctions" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="126.4" x="708.6" y="166"/><ellipse cx="749.9" cy="172.4" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M750.7,171 Q750.7813,170.8 750.875,170.7 Q750.9688,170.6 751.075,170.6 Q751.2625,170.6 751.3813,170.7125 Q751.5,170.825 751.5,171.0875 L751.5,171.7125 Q751.5,171.975 751.3875,172.0875 Q751.275,172.2 751.1,172.2 Q750.9438,172.2 750.8438,172.1313 Q750.7438,172.0625 750.7,171.8813 Q750.6813,171.7563 750.6125,171.6875 Q750.4875,171.5563 750.2625,171.4813 Q750.0375,171.4 749.8125,171.4 Q749.5313,171.4 749.2938,171.5125 Q749.0625,171.625 748.8813,171.875 Q748.7,172.125 748.7,172.4688 L748.7,172.8375 Q748.7,173.25 749.0375,173.525 Q749.375,173.8 749.975,173.8 Q750.3313,173.8 750.5813,173.7188 Q750.725,173.675 750.8875,173.5313 Q750.9938,173.45 751.05,173.425 Q751.1063,173.4 751.175,173.4 Q751.3063,173.4 751.4,173.5063 Q751.5,173.6063 751.5,173.75 Q751.5,173.8875 751.3625,174.05 Q751.1625,174.2875 750.8438,174.4188 Q750.425,174.6 749.9125,174.6 Q749.3125,174.6 748.8313,174.3625 Q748.4438,174.175 748.1688,173.7688 Q747.9,173.3625 747.9,172.8813 L747.9,172.4438 Q747.9,171.9438 748.1375,171.5063 Q748.3813,171.0688 748.8,170.8375 Q749.225,170.6 749.7,170.6 Q749.9875,170.6 750.2375,170.7 Q750.4875,170.8 750.7,171 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="40.4" x="758.1" y="174.6914">AdminFunctions</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="709" x2="834.6" y1="178.8" y2="178.8"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70.4" x="711" y="186.2133">-*handler: DatabaseHandler</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="709" x2="834.6" y1="189.0438" y2="189.0438"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="121.6" x="711" y="196.457">+AdminFunctions(*db: DatabaseHandler) explicit</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="60.4" x="711" y="203.5008">+editLawFirmInfo(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="41.6" x="711" y="210.5445">+editUser(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="48" x="711" y="217.5883">+deleteUser(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="42.4" x="711" y="224.632">+newUser(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="88.8" x="711" y="231.6758">+rolesSelectionMenu(): static string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="89.2" x="711" y="238.7195">+setEmailServerCredentials() : void</text></g><!--MD5=[24b830251de225ada09b1f8f8b0109e6]
+class ReceptionistFunctions--><g id="elem_ReceptionistFunctions"><rect codeLine="161" fill="#F1F1F1" height="89.6375" id="ReceptionistFunctions" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="123.6" x="849.2" y="159"/><ellipse cx="881.3" cy="165.4" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M882.1,164 Q882.1813,163.8 882.275,163.7 Q882.3688,163.6 882.475,163.6 Q882.6625,163.6 882.7813,163.7125 Q882.9,163.825 882.9,164.0875 L882.9,164.7125 Q882.9,164.975 882.7875,165.0875 Q882.675,165.2 882.5,165.2 Q882.3438,165.2 882.2438,165.1313 Q882.1438,165.0625 882.1,164.8813 Q882.0813,164.7563 882.0125,164.6875 Q881.8875,164.5563 881.6625,164.4813 Q881.4375,164.4 881.2125,164.4 Q880.9313,164.4 880.6938,164.5125 Q880.4625,164.625 880.2813,164.875 Q880.1,165.125 880.1,165.4688 L880.1,165.8375 Q880.1,166.25 880.4375,166.525 Q880.775,166.8 881.375,166.8 Q881.7313,166.8 881.9813,166.7188 Q882.125,166.675 882.2875,166.5313 Q882.3938,166.45 882.45,166.425 Q882.5063,166.4 882.575,166.4 Q882.7063,166.4 882.8,166.5063 Q882.9,166.6063 882.9,166.75 Q882.9,166.8875 882.7625,167.05 Q882.5625,167.2875 882.2438,167.4188 Q881.825,167.6 881.3125,167.6 Q880.7125,167.6 880.2313,167.3625 Q879.8438,167.175 879.5688,166.7688 Q879.3,166.3625 879.3,165.8813 L879.3,165.4438 Q879.3,164.9438 879.5375,164.5063 Q879.7813,164.0688 880.2,163.8375 Q880.625,163.6 881.1,163.6 Q881.3875,163.6 881.6375,163.7 Q881.8875,163.8 882.1,164 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="56" x="889.5" y="167.6914">ReceptionistFunctions</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="849.6" x2="972.4" y1="171.8" y2="171.8"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70.4" x="851.6" y="179.2133">-*handler: DatabaseHandler</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="849.6" x2="972.4" y1="182.0438" y2="182.0438"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="118.8" x="851.6" y="189.457">+ReceptionistFunctions(*db: DatabaseHandler)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="53.2" x="851.6" y="196.5008">+newCaseFile(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70" x="851.6" y="203.5445">+updateCaseFileInfo(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="67.6" x="851.6" y="210.5883">+displayCaseStatus(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="62.4" x="851.6" y="217.632">+newAppointment(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="72.8" x="851.6" y="224.6758">+displayAppointments(); void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="61.6" x="851.6" y="231.7195">+editAppointment(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="68" x="851.6" y="238.7633">+deleteAppointment(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="73.6" x="851.6" y="245.807">+displayAvailableSlots(): void</text></g><!--MD5=[a7b3e491733b68c0a5fce2036f46890a]
+class ClerkFunctions--><g id="elem_ClerkFunctions"><rect codeLine="147" fill="#F1F1F1" height="96.6813" id="ClerkFunctions" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="121.2" x="986.8" y="155.4"/><ellipse cx="1026.7" cy="161.8" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M1027.5,160.4 Q1027.5813,160.2 1027.675,160.1 Q1027.7688,160 1027.875,160 Q1028.0625,160 1028.1813,160.1125 Q1028.3,160.225 1028.3,160.4875 L1028.3,161.1125 Q1028.3,161.375 1028.1875,161.4875 Q1028.075,161.6 1027.9,161.6 Q1027.7438,161.6 1027.6438,161.5313 Q1027.5438,161.4625 1027.5,161.2813 Q1027.4813,161.1563 1027.4125,161.0875 Q1027.2875,160.9563 1027.0625,160.8813 Q1026.8375,160.8 1026.6125,160.8 Q1026.3313,160.8 1026.0938,160.9125 Q1025.8625,161.025 1025.6813,161.275 Q1025.5,161.525 1025.5,161.8688 L1025.5,162.2375 Q1025.5,162.65 1025.8375,162.925 Q1026.175,163.2 1026.775,163.2 Q1027.1313,163.2 1027.3813,163.1188 Q1027.525,163.075 1027.6875,162.9313 Q1027.7938,162.85 1027.85,162.825 Q1027.9063,162.8 1027.975,162.8 Q1028.1063,162.8 1028.2,162.9063 Q1028.3,163.0063 1028.3,163.15 Q1028.3,163.2875 1028.1625,163.45 Q1027.9625,163.6875 1027.6438,163.8188 Q1027.225,164 1026.7125,164 Q1026.1125,164 1025.6313,163.7625 Q1025.2438,163.575 1024.9688,163.1688 Q1024.7,162.7625 1024.7,162.2813 L1024.7,161.8438 Q1024.7,161.3438 1024.9375,160.9063 Q1025.1813,160.4688 1025.6,160.2375 Q1026.025,160 1026.5,160 Q1026.7875,160 1027.0375,160.1 Q1027.2875,160.2 1027.5,160.4 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="38" x="1034.9" y="164.0914">ClerkFunctions</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="987.2" x2="1107.6" y1="168.2" y2="168.2"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70.4" x="989.2" y="175.6133">-*handler: DatabaseHandler</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="116.4" x="989.2" y="182.657">-*caseFileManagement: CaseFileManagement</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="987.2" x2="1107.6" y1="185.4875" y2="185.4875"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="100.8" x="989.2" y="192.9008">+ClerkFunctions(*db: DatabaseHandler)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="48.4" x="989.2" y="199.9445">~+ClerkFunctions()</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="55.2" x="989.2" y="206.9883">+editCaseData(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="68.4" x="989.2" y="214.032">+listUpcomingCases(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="60.8" x="989.2" y="221.0758">+displayCaseInfo(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="84.8" x="989.2" y="228.1195">+displayCasesForALawyer(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="62.4" x="989.2" y="235.1633">+newAppointment(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="61.6" x="989.2" y="242.207">+editAppointment(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="68" x="989.2" y="249.2508">+deleteAppointment(): void</text></g><!--MD5=[302fdd155bf39aafb272df2fe4c2cf06]
+class LawyerFunctions--><g id="elem_LawyerFunctions"><rect codeLine="187" fill="#F1F1F1" height="110.7688" id="LawyerFunctions" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="186.4" x="620.6" y="300.6"/><ellipse cx="690.7" cy="307" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M691.5,305.6 Q691.5813,305.4 691.675,305.3 Q691.7688,305.2 691.875,305.2 Q692.0625,305.2 692.1813,305.3125 Q692.3,305.425 692.3,305.6875 L692.3,306.3125 Q692.3,306.575 692.1875,306.6875 Q692.075,306.8 691.9,306.8 Q691.7438,306.8 691.6438,306.7313 Q691.5438,306.6625 691.5,306.4813 Q691.4813,306.3563 691.4125,306.2875 Q691.2875,306.1563 691.0625,306.0813 Q690.8375,306 690.6125,306 Q690.3313,306 690.0938,306.1125 Q689.8625,306.225 689.6813,306.475 Q689.5,306.725 689.5,307.0688 L689.5,307.4375 Q689.5,307.85 689.8375,308.125 Q690.175,308.4 690.775,308.4 Q691.1313,308.4 691.3813,308.3188 Q691.525,308.275 691.6875,308.1313 Q691.7938,308.05 691.85,308.025 Q691.9063,308 691.975,308 Q692.1063,308 692.2,308.1063 Q692.3,308.2063 692.3,308.35 Q692.3,308.4875 692.1625,308.65 Q691.9625,308.8875 691.6438,309.0188 Q691.225,309.2 690.7125,309.2 Q690.1125,309.2 689.6313,308.9625 Q689.2438,308.775 688.9688,308.3688 Q688.7,307.9625 688.7,307.4813 L688.7,307.0438 Q688.7,306.5438 688.9375,306.1063 Q689.1813,305.6688 689.6,305.4375 Q690.025,305.2 690.5,305.2 Q690.7875,305.2 691.0375,305.3 Q691.2875,305.4 691.5,305.6 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="42.8" x="698.9" y="309.2914">LawyerFunctions</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="621" x2="806.6" y1="313.4" y2="313.4"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="72" x="623" y="320.8133">-*handler : DatabaseHandler</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="118" x="623" y="327.857">-*caseFileManagement : CaseFileManagement</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="33.2" x="623" y="334.9008">-name: string</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="621" x2="806.6" y1="337.7313" y2="337.7313"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="181.6" x="623" y="345.1445">+LawyerFunctions(*db : DatabaseHandler, lEmail : string, lName : string)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="53.2" x="623" y="352.1883">+~LawyerFunctions()</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="61.6" x="623" y="359.232">+displayMyCases(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="68.8" x="623" y="366.2758">+changeCaseStatus(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="80.4" x="623" y="373.3195">+setNewCourseOfAction() : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70" x="623" y="380.3633">+displayCaseFileInfo(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="63.2" x="623" y="387.407">+editCaseFileInfo() : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="78.4" x="623" y="394.4508">+displayMyAppointments():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="62.8" x="623" y="401.4945">+editAppointments():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="62" x="623" y="408.5383">+caseMenu():virtual void</text></g><!--MD5=[b24ed8d4ae84bae9290d9aab401637c7]
+class Manager--><g id="elem_Manager"><rect codeLine="175" fill="#F1F1F1" height="82.5938" id="Manager" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="168" x="526.6" y="162.6"/><ellipse cx="597.7" cy="169" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M598.5,167.6 Q598.5813,167.4 598.675,167.3 Q598.7688,167.2 598.875,167.2 Q599.0625,167.2 599.1813,167.3125 Q599.3,167.425 599.3,167.6875 L599.3,168.3125 Q599.3,168.575 599.1875,168.6875 Q599.075,168.8 598.9,168.8 Q598.7438,168.8 598.6438,168.7313 Q598.5438,168.6625 598.5,168.4813 Q598.4813,168.3563 598.4125,168.2875 Q598.2875,168.1563 598.0625,168.0813 Q597.8375,168 597.6125,168 Q597.3313,168 597.0938,168.1125 Q596.8625,168.225 596.6813,168.475 Q596.5,168.725 596.5,169.0688 L596.5,169.4375 Q596.5,169.85 596.8375,170.125 Q597.175,170.4 597.775,170.4 Q598.1313,170.4 598.3813,170.3188 Q598.525,170.275 598.6875,170.1313 Q598.7938,170.05 598.85,170.025 Q598.9063,170 598.975,170 Q599.1063,170 599.2,170.1063 Q599.3,170.2063 599.3,170.35 Q599.3,170.4875 599.1625,170.65 Q598.9625,170.8875 598.6438,171.0188 Q598.225,171.2 597.7125,171.2 Q597.1125,171.2 596.6313,170.9625 Q596.2438,170.775 595.9688,170.3688 Q595.7,169.9625 595.7,169.4813 L595.7,169.0438 Q595.7,168.5438 595.9375,168.1063 Q596.1813,167.6688 596.6,167.4375 Q597.025,167.2 597.5,167.2 Q597.7875,167.2 598.0375,167.3 Q598.2875,167.4 598.5,167.6 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="22.4" x="605.9" y="171.2914">Manager</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="527" x2="694.2" y1="175.4" y2="175.4"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70.4" x="529" y="182.8133">-*handler: DatabaseHandler</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="33.2" x="529" y="189.857">-name: string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="30.8" x="529" y="196.9008">-email:string</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="527" x2="694.2" y1="199.7313" y2="199.7313"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="163.2" x="529" y="207.1445">+Manager(*db : DatabaseHandler, &amp;lEmail,&amp;lName : const string)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="73.6" x="529" y="214.1883">+casesMenu() override : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="86" x="529" y="221.232">+displayCaseByDepartment():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="85.2" x="529" y="228.2758">+changeLawyerAssignment():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="69.6" x="529" y="235.3195">+setCaseDepartment():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="68.4" x="529" y="242.3633">+firmWideCaseMenu():void</text></g><!--MD5=[2daba39ec272f929778d879203905173]
+class CaseFileManagement--><g id="elem_CaseFileManagement"><rect codeLine="210" fill="#F1F1F1" height="110.7688" id="CaseFileManagement" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="117.2" x="740.4" y="458.4"/><ellipse cx="769.7" cy="464.8" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M770.5,463.4 Q770.5813,463.2 770.675,463.1 Q770.7688,463 770.875,463 Q771.0625,463 771.1813,463.1125 Q771.3,463.225 771.3,463.4875 L771.3,464.1125 Q771.3,464.375 771.1875,464.4875 Q771.075,464.6 770.9,464.6 Q770.7438,464.6 770.6438,464.5313 Q770.5438,464.4625 770.5,464.2813 Q770.4813,464.1563 770.4125,464.0875 Q770.2875,463.9563 770.0625,463.8813 Q769.8375,463.8 769.6125,463.8 Q769.3313,463.8 769.0938,463.9125 Q768.8625,464.025 768.6813,464.275 Q768.5,464.525 768.5,464.8688 L768.5,465.2375 Q768.5,465.65 768.8375,465.925 Q769.175,466.2 769.775,466.2 Q770.1313,466.2 770.3813,466.1188 Q770.525,466.075 770.6875,465.9313 Q770.7938,465.85 770.85,465.825 Q770.9063,465.8 770.975,465.8 Q771.1063,465.8 771.2,465.9063 Q771.3,466.0063 771.3,466.15 Q771.3,466.2875 771.1625,466.45 Q770.9625,466.6875 770.6438,466.8188 Q770.225,467 769.7125,467 Q769.1125,467 768.6313,466.7625 Q768.2438,466.575 767.9688,466.1688 Q767.7,465.7625 767.7,465.2813 L767.7,464.8438 Q767.7,464.3438 767.9375,463.9063 Q768.1813,463.4688 768.6,463.2375 Q769.025,463 769.5,463 Q769.7875,463 770.0375,463.1 Q770.2875,463.2 770.5,463.4 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="55.2" x="777.9" y="467.0914">CaseFileManagement</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="740.8" x2="857.2" y1="471.2" y2="471.2"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="27.2" x="742.8" y="478.6133">-opt: string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70" x="742.8" y="485.657">*handler : DatabaseHandler</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="740.8" x2="857.2" y1="488.4875" y2="488.4875"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="42.4" x="742.8" y="495.9008">+newCase():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="53.6" x="742.8" y="502.9445">+editCaseData():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="36.8" x="742.8" y="509.9883">+display():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="66" x="742.8" y="517.032">+updateCaseStatus():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="77.2" x="742.8" y="524.0758">+assignCaseToALawyer():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="77.2" x="742.8" y="531.1195">+setNewCourseOfAction():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="60.8" x="742.8" y="538.1633">+displayCaseInfo(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="112.4" x="742.8" y="545.207">+displayCaseInfo(caseNumber: long int):void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="66" x="742.8" y="552.2508">+displayCaseStatus():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="107.2" x="742.8" y="559.2945">+displayCasesForAParticularLawyer():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70" x="742.8" y="566.3383">+listUpcomingCases() : void</text></g><!--MD5=[6bc8553a7c174dac476851af401a8fda]
+class caseFileAttributes--><g id="elem_caseFileAttributes"><rect codeLine="226" fill="#F1F1F1" height="124.8563" id="caseFileAttributes" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="76.8" x="649.4" y="451.4"/><ellipse cx="663.86" cy="457.8" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M664.66,456.4 Q664.7413,456.2 664.835,456.1 Q664.9288,456 665.035,456 Q665.2225,456 665.3413,456.1125 Q665.46,456.225 665.46,456.4875 L665.46,457.1125 Q665.46,457.375 665.3475,457.4875 Q665.235,457.6 665.06,457.6 Q664.9038,457.6 664.8038,457.5313 Q664.7038,457.4625 664.66,457.2813 Q664.6413,457.1563 664.5725,457.0875 Q664.4475,456.9563 664.2225,456.8813 Q663.9975,456.8 663.7725,456.8 Q663.4913,456.8 663.2538,456.9125 Q663.0225,457.025 662.8413,457.275 Q662.66,457.525 662.66,457.8688 L662.66,458.2375 Q662.66,458.65 662.9975,458.925 Q663.335,459.2 663.935,459.2 Q664.2913,459.2 664.5413,459.1188 Q664.685,459.075 664.8475,458.9313 Q664.9538,458.85 665.01,458.825 Q665.0663,458.8 665.135,458.8 Q665.2663,458.8 665.36,458.9063 Q665.46,459.0063 665.46,459.15 Q665.46,459.2875 665.3225,459.45 Q665.1225,459.6875 664.8038,459.8188 Q664.385,460 663.8725,460 Q663.2725,460 662.7913,459.7625 Q662.4038,459.575 662.1288,459.1688 Q661.86,458.7625 661.86,458.2813 L661.86,457.8438 Q661.86,457.3438 662.0975,456.9063 Q662.3413,456.4688 662.76,456.2375 Q663.185,456 663.66,456 Q663.9475,456 664.1975,456.1 Q664.4475,456.2 664.66,456.4 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="45.2" x="671.34" y="460.0914">caseFileAttributes</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="649.8" x2="725.8" y1="464.2" y2="464.2"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="47.6" x="651.8" y="471.6133">+department:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="54" x="651.8" y="478.657">+claimantName:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="58.8" x="651.8" y="485.7008">+defendantName:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="35.2" x="651.8" y="492.7445">+district:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="72" x="651.8" y="499.7883">+previousHearingDate:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="60.8" x="651.8" y="506.832">+nextHearingDate:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="47.2" x="651.8" y="513.8758">+judgeName:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46" x="651.8" y="520.9195">+courtName:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="50.4" x="651.8" y="527.9633">+caseNumber:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="49.6" x="651.8" y="535.007">+lawyerNAme:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46.8" x="651.8" y="542.0508">+caseStatus:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="58.8" x="651.8" y="549.0945">+lawyerIdNumber:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="69.2" x="651.8" y="556.1383">+nextCourseOfAction:string</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="649.8" x2="725.8" y1="558.9688" y2="558.9688"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="67.6" x="651.8" y="566.382">+caseFileAttributes() : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="55.2" x="651.8" y="573.4258">+display() const : void</text></g><!--MD5=[4bf8aff396996fef456cd268939daa24]
+class Config--><g id="elem_Config"><rect codeLine="4" fill="#F1F1F1" height="82.5938" id="Config" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="160" x="1288.6" y="744.6"/><ellipse cx="1358.7" cy="751" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M1359.5,749.6 Q1359.5813,749.4 1359.675,749.3 Q1359.7688,749.2 1359.875,749.2 Q1360.0625,749.2 1360.1813,749.3125 Q1360.3,749.425 1360.3,749.6875 L1360.3,750.3125 Q1360.3,750.575 1360.1875,750.6875 Q1360.075,750.8 1359.9,750.8 Q1359.7438,750.8 1359.6438,750.7313 Q1359.5438,750.6625 1359.5,750.4813 Q1359.4813,750.3563 1359.4125,750.2875 Q1359.2875,750.1563 1359.0625,750.0813 Q1358.8375,750 1358.6125,750 Q1358.3313,750 1358.0938,750.1125 Q1357.8625,750.225 1357.6813,750.475 Q1357.5,750.725 1357.5,751.0688 L1357.5,751.4375 Q1357.5,751.85 1357.8375,752.125 Q1358.175,752.4 1358.775,752.4 Q1359.1313,752.4 1359.3813,752.3188 Q1359.525,752.275 1359.6875,752.1313 Q1359.7938,752.05 1359.85,752.025 Q1359.9063,752 1359.975,752 Q1360.1063,752 1360.2,752.1063 Q1360.3,752.2063 1360.3,752.35 Q1360.3,752.4875 1360.1625,752.65 Q1359.9625,752.8875 1359.6438,753.0188 Q1359.225,753.2 1358.7125,753.2 Q1358.1125,753.2 1357.6313,752.9625 Q1357.2438,752.775 1356.9688,752.3688 Q1356.7,751.9625 1356.7,751.4813 L1356.7,751.0438 Q1356.7,750.5438 1356.9375,750.1063 Q1357.1813,749.6688 1357.6,749.4375 Q1358.025,749.2 1358.5,749.2 Q1358.7875,749.2 1359.0375,749.3 Q1359.2875,749.4 1359.5,749.6 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="16.4" x="1366.9" y="753.2914">Config</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="1289" x2="1448.2" y1="757.4" y2="757.4"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="54" x="1291" y="764.8133">-*connection: MYSQL</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="98" x="1291" y="771.857">-checkConfigFileLocation : const string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="102.4" x="1291" y="778.9008">-databaseCredentialsFileLocation: string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="64.4" x="1291" y="785.9445">-checkConfigFile: fstream</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="85.6" x="1291" y="792.9883">-databaseCredentialsFile: fstream</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="1289" x2="1448.2" y1="795.8188" y2="795.8188"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="23.6" x="1291" y="803.232">+Config()</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="67.2" x="1291" y="810.2758">+setupForFirstTime(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="155.2" x="1291" y="817.3195">+loadDatabaseCredentials(&amp;credentials: DbCredentials): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="48" x="1291" y="824.3633">+configured(): bool</text></g><!--MD5=[e1e79fb7675434802d8a5d105105c07e]
+class LoginSystem--><g id="elem_LoginSystem"><rect codeLine="89" fill="#F1F1F1" height="110.7688" id="LoginSystem" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="218" x="2.8" y="300.6"/><ellipse cx="93.9" cy="307" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M94.7,305.6 Q94.7813,305.4 94.875,305.3 Q94.9688,305.2 95.075,305.2 Q95.2625,305.2 95.3813,305.3125 Q95.5,305.425 95.5,305.6875 L95.5,306.3125 Q95.5,306.575 95.3875,306.6875 Q95.275,306.8 95.1,306.8 Q94.9438,306.8 94.8438,306.7313 Q94.7438,306.6625 94.7,306.4813 Q94.6813,306.3563 94.6125,306.2875 Q94.4875,306.1563 94.2625,306.0813 Q94.0375,306 93.8125,306 Q93.5313,306 93.2938,306.1125 Q93.0625,306.225 92.8813,306.475 Q92.7,306.725 92.7,307.0688 L92.7,307.4375 Q92.7,307.85 93.0375,308.125 Q93.375,308.4 93.975,308.4 Q94.3313,308.4 94.5813,308.3188 Q94.725,308.275 94.8875,308.1313 Q94.9938,308.05 95.05,308.025 Q95.1063,308 95.175,308 Q95.3063,308 95.4,308.1063 Q95.5,308.2063 95.5,308.35 Q95.5,308.4875 95.3625,308.65 Q95.1625,308.8875 94.8438,309.0188 Q94.425,309.2 93.9125,309.2 Q93.3125,309.2 92.8313,308.9625 Q92.4438,308.775 92.1688,308.3688 Q91.9,307.9625 91.9,307.4813 L91.9,307.0438 Q91.9,306.5438 92.1375,306.1063 Q92.3813,305.6688 92.8,305.4375 Q93.225,305.2 93.7,305.2 Q93.9875,305.2 94.2375,305.3 Q94.4875,305.4 94.7,305.6 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="32.4" x="102.1" y="309.2914">LoginSystem</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="3.2" x2="220.4" y1="313.4" y2="313.4"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70.4" x="5.2" y="320.8133">-*handler: DatabaseHandler</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="59.2" x="5.2" y="327.857">-role,email,name: string</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="3.2" x2="220.4" y1="330.6875" y2="330.6875"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="96.8" x="5.2" y="338.1008">+LoginSystem(*db : DatabaseHandler)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="45.6" x="5.2" y="345.1445">+loginLoop(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="48.4" x="5.2" y="352.1883">+loginAction(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="58" x="5.2" y="359.232">+resetPassword(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="136.4" x="5.2" y="366.2758">+checkUserPresent(&amp;enteredEmail: const string): bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="213.2" x="5.2" y="373.3195">+matchPassword(&amp;enteredEmail: const string, &amp;enteredPassword: const string): bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="85.2" x="5.2" y="380.3633">+getNameAndRoleFromDb(): coid</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="44" x="5.2" y="387.407">+getRole(): string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46.8" x="5.2" y="394.4508">+getName(): string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46" x="5.2" y="401.4945">+getEmail(): string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="66" x="5.2" y="408.5383">+resetLoginSystem(): void</text></g><!--MD5=[c508b5b6bbe276ff5e2700b6641f837f]
+class Appointment--><g id="elem_Appointment"><rect codeLine="245" fill="#F1F1F1" height="103.725" id="Appointment" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="125.6" x="133" y="462"/><ellipse cx="178.3" cy="468.4" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M179.1,467 Q179.1813,466.8 179.275,466.7 Q179.3688,466.6 179.475,466.6 Q179.6625,466.6 179.7813,466.7125 Q179.9,466.825 179.9,467.0875 L179.9,467.7125 Q179.9,467.975 179.7875,468.0875 Q179.675,468.2 179.5,468.2 Q179.3438,468.2 179.2438,468.1313 Q179.1438,468.0625 179.1,467.8813 Q179.0813,467.7563 179.0125,467.6875 Q178.8875,467.5563 178.6625,467.4813 Q178.4375,467.4 178.2125,467.4 Q177.9313,467.4 177.6938,467.5125 Q177.4625,467.625 177.2813,467.875 Q177.1,468.125 177.1,468.4688 L177.1,468.8375 Q177.1,469.25 177.4375,469.525 Q177.775,469.8 178.375,469.8 Q178.7313,469.8 178.9813,469.7188 Q179.125,469.675 179.2875,469.5313 Q179.3938,469.45 179.45,469.425 Q179.5063,469.4 179.575,469.4 Q179.7063,469.4 179.8,469.5063 Q179.9,469.6063 179.9,469.75 Q179.9,469.8875 179.7625,470.05 Q179.5625,470.2875 179.2438,470.4188 Q178.825,470.6 178.3125,470.6 Q177.7125,470.6 177.2313,470.3625 Q176.8438,470.175 176.5688,469.7688 Q176.3,469.3625 176.3,468.8813 L176.3,468.4438 Q176.3,467.9438 176.5375,467.5063 Q176.7813,467.0688 177.2,466.8375 Q177.625,466.6 178.1,466.6 Q178.3875,466.6 178.6375,466.7 Q178.8875,466.8 179.1,467 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="31.6" x="186.5" y="470.6914">Appointment</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="133.4" x2="258.2" y1="474.8" y2="474.8"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="70.4" x="135.4" y="482.2133">-*handler: DatabaseHandler</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="46.4" x="135.4" y="489.257">-ClientName:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="45.6" x="135.4" y="496.3008">-ClientEmail:string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="49.2" x="135.4" y="503.3445">-LawyerEmail:string</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="133.4" x2="258.2" y1="506.175" y2="506.175"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="120.8" x="135.4" y="513.5883">+AppointmentFunctions (*db: DatabaseHandler)</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="64" x="135.4" y="520.632">+new_Appointment():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="72.4" x="135.4" y="527.6758">+Display_Appointment():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="101.2" x="135.4" y="534.7195">+DisplayAppointmentForALawyer(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="63.2" x="135.4" y="541.7633">+edit_Appointment():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="67.2" x="135.4" y="548.807">+DeleteAppointment():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="99.6" x="135.4" y="555.8508">+DisplayAvailableSlotsForLawyer():void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="90.8" x="135.4" y="562.8945">+DisplayAvailableSlotsOverall():void</text></g><!--MD5=[c7d84d37c98b0f3e04dd288db6d6a814]
+class EmailFunctions--><g id="elem_EmailFunctions"><rect codeLine="260" fill="#F1F1F1" height="96.6813" id="EmailFunctions" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="334" x="272.8" y="465.4"/><ellipse cx="418.9" cy="471.8" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M419.7,470.4 Q419.7813,470.2 419.875,470.1 Q419.9688,470 420.075,470 Q420.2625,470 420.3813,470.1125 Q420.5,470.225 420.5,470.4875 L420.5,471.1125 Q420.5,471.375 420.3875,471.4875 Q420.275,471.6 420.1,471.6 Q419.9438,471.6 419.8438,471.5313 Q419.7438,471.4625 419.7,471.2813 Q419.6813,471.1563 419.6125,471.0875 Q419.4875,470.9563 419.2625,470.8813 Q419.0375,470.8 418.8125,470.8 Q418.5313,470.8 418.2938,470.9125 Q418.0625,471.025 417.8813,471.275 Q417.7,471.525 417.7,471.8688 L417.7,472.2375 Q417.7,472.65 418.0375,472.925 Q418.375,473.2 418.975,473.2 Q419.3313,473.2 419.5813,473.1188 Q419.725,473.075 419.8875,472.9313 Q419.9938,472.85 420.05,472.825 Q420.1063,472.8 420.175,472.8 Q420.3063,472.8 420.4,472.9063 Q420.5,473.0063 420.5,473.15 Q420.5,473.2875 420.3625,473.45 Q420.1625,473.6875 419.8438,473.8188 Q419.425,474 418.9125,474 Q418.3125,474 417.8313,473.7625 Q417.4438,473.575 417.1688,473.1688 Q416.9,472.7625 416.9,472.2813 L416.9,471.8438 Q416.9,471.3438 417.1375,470.9063 Q417.3813,470.4688 417.8,470.2375 Q418.225,470 418.7,470 Q418.9875,470 419.2375,470.1 Q419.4875,470.2 419.7,470.4 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="38.4" x="427.1" y="474.0914">EmailFunctions</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="273.2" x2="606.4" y1="478.2" y2="478.2"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="45.6" x="275.2" y="485.6133">-hostname : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="54.8" x="275.2" y="492.657">-sendersEmail : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="44.8" x="275.2" y="499.7008">-password : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="52.8" x="275.2" y="506.7445">-senderName : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="21.2" x="275.2" y="513.7883">-port: int</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="50" x="275.2" y="520.832">-msg : MailMessage</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="273.2" x2="606.4" y1="523.6625" y2="523.6625"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="45.6" x="275.2" y="531.0758">+EmailFunctions()</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="116" x="275.2" y="538.1195">+loadCredentials(DatabaseHandler *db) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="314.8" x="275.2" y="545.1633">+sendEmail(&amp;recipientEmail: const string, &amp;recipientName : const string, &amp;subject : const string, &amp;content : const string) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="132.8" x="275.2" y="552.207">+sendTestEmail(&amp;recipientEmail : const string) : bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="329.2" x="275.2" y="559.2508">+checkCredentialsOk(&amp;testHostname : const string, &amp;testPassword : const string, testPort: int, &amp;recieversEmail : const string) : void</text></g><!--MD5=[7829b64950ce38e0487c4015ea331f97]
+class Date--><g id="elem_Date"><rect codeLine="274" fill="#F1F1F1" height="103.725" id="Date" rx="1" ry="1" style="stroke:#181818;stroke-width:0.20000000000000004;" width="152.4" x="1136" y="27.8"/><ellipse cx="1204.5" cy="34.2" fill="#ADD1B2" rx="4.4" ry="4.4" style="stroke:#181818;stroke-width:0.4000000000000001;"/><path d="M1205.3,32.8 Q1205.3813,32.6 1205.475,32.5 Q1205.5688,32.4 1205.675,32.4 Q1205.8625,32.4 1205.9813,32.5125 Q1206.1,32.625 1206.1,32.8875 L1206.1,33.5125 Q1206.1,33.775 1205.9875,33.8875 Q1205.875,34 1205.7,34 Q1205.5438,34 1205.4438,33.9313 Q1205.3438,33.8625 1205.3,33.6813 Q1205.2813,33.5563 1205.2125,33.4875 Q1205.0875,33.3563 1204.8625,33.2813 Q1204.6375,33.2 1204.4125,33.2 Q1204.1313,33.2 1203.8938,33.3125 Q1203.6625,33.425 1203.4813,33.675 Q1203.3,33.925 1203.3,34.2688 L1203.3,34.6375 Q1203.3,35.05 1203.6375,35.325 Q1203.975,35.6 1204.575,35.6 Q1204.9313,35.6 1205.1813,35.5188 Q1205.325,35.475 1205.4875,35.3313 Q1205.5938,35.25 1205.65,35.225 Q1205.7063,35.2 1205.775,35.2 Q1205.9063,35.2 1206,35.3063 Q1206.1,35.4063 1206.1,35.55 Q1206.1,35.6875 1205.9625,35.85 Q1205.7625,36.0875 1205.4438,36.2188 Q1205.025,36.4 1204.5125,36.4 Q1203.9125,36.4 1203.4313,36.1625 Q1203.0438,35.975 1202.7688,35.5688 Q1202.5,35.1625 1202.5,34.6813 L1202.5,34.2438 Q1202.5,33.7438 1202.7375,33.3063 Q1202.9813,32.8688 1203.4,32.6375 Q1203.825,32.4 1204.3,32.4 Q1204.5875,32.4 1204.8375,32.5 Q1205.0875,32.6 1205.3,32.8 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="12" x="1212.7" y="36.4914">Date</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="1136.4" x2="1288" y1="40.6" y2="40.6"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="147.6" x="1138.4" y="48.0133">-month,day,year,dateToday,currentMonth,currentYear : int</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="67.2" x="1138.4" y="55.057">-wDay, wDayToday : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="86" x="1138.4" y="62.1008">-*locaTime : &amp;appointmentNumber</text><line style="stroke:#181818;stroke-width:0.20000000000000004;" x1="1136.4" x2="1288" y1="64.9313" y2="64.9313"/><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="98" x="1138.4" y="72.3445">-checkLeapYear(year : int) : static bool</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="104" x="1138.4" y="79.3883">-offsetDays(dday,mmonth,yyear : int) : int</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="100" x="1138.4" y="86.432">-revoffsetDays(offset,y,*d,*m : int) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="135.2" x="1138.4" y="93.4758">-addDays(d1,m1,y1,x,&amp;dOut,&amp;mOut,&amp;yOut : int) : void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="19.2" x="1138.4" y="100.5195">+Date()</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="50.4" x="1138.4" y="107.5633">+displayDate(): void</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="80.4" x="1138.4" y="114.607">+getDateInString() const : string</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="141.6" x="1138.4" y="121.6508">+&amp;operator&lt;&lt;(&amp;os : ostream, &amp;d : Date) : friend ostream</text><text fill="#000000" font-family="sans-serif" font-size="5.6" lengthAdjust="spacing" textLength="112.4" x="1138.4" y="128.6945">+&amp;operator&gt;&gt;(&amp;is, &amp;d : Date) : friend istream</text></g><!--MD5=[013b3798c99bad0f6014358935223bfe]
+link DbCredentials to Config--><g id="link_DbCredentials_Config"><path codeLine="18" d="M1248.636,551.656 C1259.4,566.4 1271.34,583.72 1281,600.2 C1308.548,647.2 1334.488,704.252 1350.884,742.508 " fill="none" id="DbCredentials-to-Config" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="1351.708,744.428,1351.7709,740.489,1350.925,742.5876,1348.8263,741.7418,1351.708,744.428" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[128a1f364b0b71c98f12b33469bd3189]
+link DbCredentials to DatabaseHandler--><g id="link_DbCredentials_DatabaseHandler"><path codeLine="19" d="M1200.148,551.624 C1193.54,564.208 1185.656,579.224 1177.116,595.492 " fill="none" id="DbCredentials-to-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="1174.692,600.112,1177.224,598.7304,1176.9226,595.8618,1174.3905,597.2434,1174.692,600.112" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[fd35db73ddd8375801b5b0487e462cd8]
+reverse link LoginSystem to DatabaseHandler--><g id="link_LoginSystem_DatabaseHandler"><path codeLine="87" d="M97.188,416.712 C88.644,467.84 86.208,539.968 125.8,585.8 C222.288,697.492 631,749.728 880.348,771.62 " fill="none" id="LoginSystem-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="98.088,411.52,96.1023,413.6121,97.2698,416.2498,99.2555,414.1576,98.088,411.52" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[f2cde1ccf5ffe752b5ff5d11988b6001]
+reverse link Menu to DatabaseHandler--><g id="link_Menu_DatabaseHandler"><path codeLine="109" d="M1080.428,104.976 C1097.076,113.06 1112.384,123.728 1124.2,137.8 C1164.168,185.396 1144.2,214.048 1144.2,276.2 C1144.2,276.2 1144.2,276.2 1144.2,356.4 C1144.2,436.912 1132.572,524.92 1119.016,600.156 " fill="none" id="Menu-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="1075.696,102.764,1077.1942,105.2288,1080.0457,104.7939,1078.5475,102.329,1075.696,102.764" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[b8976d4350e40cef88e66ea133ee7d06]
+reverse link Menu to AdminFunctions--><g id="link_Menu_AdminFunctions"><path codeLine="126" d="M860.38,125.592 C854.112,129.54 847.988,133.628 842.2,137.8 C830.612,146.152 818.912,156.244 808.468,165.98 " fill="none" id="Menu-backto-AdminFunctions" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="862.152,124.484,858.2512,125.0352,860.456,125.544,859.9472,127.7488,862.152,124.484" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[5e269b9ce91f1e805aae6ff4c3404ada]
+reverse link Menu to ReceptionistFunctions--><g id="link_Menu_ReceptionistFunctions"><path codeLine="127" d="M934.176,126.524 C930.976,137.136 927.584,148.388 924.412,158.916 " fill="none" id="Menu-backto-ReceptionistFunctions" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="934.768,124.552,932.1969,127.5369,934.1907,126.4669,935.2607,128.4606,934.768,124.552" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[f8a854c16e94c8d665dc188e1415263c]
+reverse link Menu to ClerkFunctions--><g id="link_Menu_ClerkFunctions"><path codeLine="128" d="M985.34,126.2 C992.996,135.724 1001.08,145.78 1008.788,155.372 " fill="none" id="Menu-backto-ClerkFunctions" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="984.012,124.552,985.0166,128.3613,985.2635,126.1121,987.5127,126.3589,984.012,124.552" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[ac3fde9f3d6f82b167b48ce063aac63c]
+reverse link Menu to LawyerFunctions--><g id="link_Menu_LawyerFunctions"><path codeLine="129" d="M1077.412,105.696 C1092.12,113.7 1105.288,124.156 1115,137.8 C1129.744,158.512 1130.572,232.104 1115,252.2 C1077.604,300.456 913.4,330.18 807,344.732 " fill="none" id="Menu-backto-LawyerFunctions" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="1075.612,104.732,1078.034,107.8391,1077.3762,105.6741,1079.5413,105.0163,1075.612,104.732" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[c2fcdae48ce9b1aa6c715256acae47f5]
+reverse link Menu to Manager--><g id="link_Menu_Manager"><path codeLine="130" d="M818.692,100.384 C780.04,109.096 738.28,121.204 701.8,137.8 C687.42,144.344 673.008,153.312 660.028,162.52 " fill="none" id="Menu-backto-Manager" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="820.648,99.948,816.7866,99.1671,818.6956,100.3819,817.4808,102.2908,820.648,99.948" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[f03986e431139b017484db64de32c520]
+reverse link AdminFunctions to DatabaseHandler--><g id="link_AdminFunctions_DatabaseHandler"><path codeLine="131" d="M825.196,244.26 C830.756,247.304 836.472,250.028 842.2,252.2 C881.744,267.196 1001.632,245.768 1031,276.2 C1053.672,299.696 1065.612,464.368 1071.664,600.184 " fill="none" id="AdminFunctions-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="820.568,241.636,821.8667,244.2115,824.7437,244.0033,823.4449,241.4277,820.568,241.636" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[d902993ec3190b6f4436459577693a70]
+reverse link ReceptionistFunctions to DatabaseHandler--><g id="link_ReceptionistFunctions_DatabaseHandler"><path codeLine="132" d="M977.54,251.084 C978.292,251.464 979.048,251.836 979.8,252.2 C1013.056,268.304 1036.844,246.932 1059.4,276.2 C1079.196,301.884 1082.22,465.188 1081.192,600.04 " fill="none" id="ReceptionistFunctions-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="972.908,248.664,974.2958,251.1926,977.1637,250.8841,975.7759,248.3555,972.908,248.664" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[0f1702069f6600a2d38c11925ec272db]
+reverse link ClerkFunctions to DatabaseHandler--><g id="link_ClerkFunctions_DatabaseHandler"><path codeLine="133" d="M1080.948,257.096 C1083.736,263.348 1086.124,269.792 1087.8,276.2 C1115.22,381.104 1113.984,502.34 1105.256,600.196 " fill="none" id="ClerkFunctions-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="1078.744,252.352,1078.3062,255.203,1080.7695,256.7037,1081.2073,253.8527,1078.744,252.352" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[29136d94c679d1cf4bdda77a0ed3f623]
+reverse link Manager to DatabaseHandler--><g id="link_Manager_DatabaseHandler"><path codeLine="134" d="M691.876,247.38 C695.216,249.028 698.536,250.64 701.8,252.2 C750.88,275.64 774.036,263.924 814.2,300.6 C903.268,381.928 968.4,500.564 1011.588,600.12 " fill="none" id="Manager-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="687.136,245.032,688.5732,247.5329,691.4345,247.1681,689.9973,244.6672,687.136,245.032" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[4a3025900bbd8645a685f32209f9c0b4]
+reverse link LawyerFunctions to DatabaseHandler--><g id="link_LawyerFunctions_DatabaseHandler"><path codeLine="135" d="M652.26,415.788 C648.592,421.548 645.416,427.576 643,433.8 C618.544,496.772 606.544,528.928 643,585.8 C695.74,668.076 791.868,716.892 880.312,745.624 " fill="none" id="LawyerFunctions-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="655.16,411.436,652.4981,412.547,652.4999,415.4315,655.1618,414.3204,655.16,411.436" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[ca0fb24162f210956cb60929627707e4]
+link Manager to LawyerFunctions--><g id="link_Manager_LawyerFunctions"><path codeLine="174" d="M638.528,245.172 C648.732,260.14 660.512,277.424 671.68,293.808 " fill="none" id="Manager-to-LawyerFunctions" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="674.064,292.336,676.256,300.52,669.436,295.488,674.064,292.336" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[4f6d50ff3b7787e679ec5453ecfe9faf]
+reverse link CaseFileManagement to DatabaseHandler--><g id="link_CaseFileManagement_DatabaseHandler"><path codeLine="208" d="M859.344,572.984 C868.08,581.496 877.436,590.608 887.18,600.1 " fill="none" id="CaseFileManagement-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="855.508,569.244,856.111,572.0647,858.9466,572.593,858.3437,569.7723,855.508,569.244" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[528a3487e7b9a822822f8f4f6e2c0e57]
+reverse link LawyerFunctions to CaseFileManagement--><g id="link_LawyerFunctions_CaseFileManagement"><path codeLine="209" d="M746.192,416.092 C753.72,429.964 761.7,444.668 769.112,458.328 " fill="none" id="LawyerFunctions-backto-CaseFileManagement" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="743.66,411.42,743.3981,414.2925,745.9489,415.6391,746.2108,412.7666,743.66,411.42" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[2e4cf44b035b9ccb8cc9c9d03a50caf2]
+reverse link Appointment to DatabaseHandler--><g id="link_Appointment_DatabaseHandler"><path codeLine="244" d="M242.884,569.188 C250.064,575.452 257.776,581.216 265.8,585.8 C457.752,695.432 708.66,745.264 880.38,767.648 " fill="none" id="Appointment-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="none" points="238.952,565.664,239.6708,568.4574,242.5258,568.8683,241.807,566.0749,238.952,565.664" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[111e368257407865f320c1634d6d8fb8]
+reverse link EmailFunctions to DatabaseHandler--><g id="link_EmailFunctions_DatabaseHandler"><path codeLine="259" d="M554.552,563.008 C645.084,601.516 773.484,656.132 880.38,701.6 " fill="none" id="EmailFunctions-backto-DatabaseHandler" style="stroke:#181818;stroke-width:0.4000000000000001;"/><polygon fill="#181818" points="552.688,562.216,555.3742,565.0977,554.5284,562.999,556.627,562.1531,552.688,562.216" style="stroke:#181818;stroke-width:0.4000000000000001;"/></g><!--MD5=[08e2201b55feb9745f4e759f87d352be]
+@startuml
+'https://plantuml.com/class-diagram
+skinparam classAttributeIconSize 0
+
+class Config{
+-*connection: MYSQL
+-checkConfigFileLocation : const string
+-databaseCredentialsFileLocation: string
+-checkConfigFile: fstream
+-databaseCredentialsFile: fstream
++Config()
++setupForFirstTime(): void
++loadDatabaseCredentials(&credentials: DbCredentials): void
++configured(): bool
+}
+
+frame Database{
+
+DbCredentials - -> Config
+DbCredentials - -* DatabaseHandler
+
+class DbCredentials{
++ hostname : string
++ username : string
++ password : string
++ database :  string
++ port : int
++ DbCredentials()
++ DbCredentials (&db: DbCredentials)
++ display(): void
+
+}
+
+class DatabaseHandler{
+-*connection: MYSQL
+-*res: MYSQL_RES
+-row: MYSQL_ROW
+-*instance: static DatabaseHandler
+-DatabaseHandler();
+-friend MYSQL
++credentials: DbCredentials
++createInstance(): static *DatabaseHandler
++makeConnection(): bool
++setCredentials(&cr: DbCredentials): void
++closeConnection(): void
++getLawFirmInfo(lawFirmInfo &info)
++editLawFirmInfo(&info: LawFirmInfo): void
++checkTableIsEmpty(tableName: string) : bool
++deleteAllDataInTable(tableName: string): void
++reconnect(): void
++executeQuery(&query: string): MYSQL_RES*
++executeQuery(&query: string, &res: MYSQL_RES): void
++checkUserNameAndPassword(&email: const string, &pwd: const string): bool
++getUserNameAndRole(&name : string, &role string, &email : string) : void
++checkUserExists(&email : const string) : bool
++checkUserWithRoleExists (&email : const string, &role : const string) : bool
++updateUsersTable(&columnToUpdate : const string, &newDataForColumn: const string, &whereEmail : const string): void
++ deleteUser(&email: const string): void
++addNewUser(&name : const string, &password : const string, &email : const string, &role : const string): void
++newCase(CaseFileAttributes &details): long int
++editCaseData(const string &columnToEdit, const string &newData, long caseNumber):void
++updateCaseData(&columnToEdit : cosnt string, &newData : const string, caseNumber : long int)
++updateCaseStatus(const string &caseStatus, long int caseNumber):void
++assignCaseToALawyer(const string &lawyerName, long caseNumber):void
++setNewCourseOfAction(const string &nextCourseOfAction, long caseNumber):void
++checkCaseExists(long int caseNumber):bool
++getCaseFileInfo(caseNumber : int, &caseDetails : CaseFileAttributes) : void
++getDataForOneColumn(&column : const string, caseNumber : long int) : string
++displayCasesForAParticularLawyer(&lawEmail : const string) : void
++listUpcomingCases() : void
++listCasesByDepartment(&department: const string) : void
++getEmailServerCredentials(string &hostname, string &sendersEmail, string &password, string &senderName, int &port) : void
++setEmailServerCredentials(const string &hostname, const string &sendersEmail, const string &password,const string &senderName, const int &port) : void
++displayAvailableSlots(const string &lawyerEmail) : void
++checkSlotAvailable(const string &slotId) : bool
++bookSlot(const string &slotID, const string& clientEmail, const string &clientName, const string &caseNumber) : string
++getAppointmentDetails(const string &appointmentNumber, string &startTime,  string &endTime, string &date ) : void
++displayUpcomingAppointments() : void
++displayUpcomingAppointments(const string &lawyerEmail):void
++ getClientEmail(const string &appointmentNumber) : string
++deleteAppointment(const string &appointmentNumber): void
++displaySlots(): void
++createSlots() : void
++deleteSlot() : void
+}
+
+}
+LoginSystem o- - - DatabaseHandler
+
+class LoginSystem{
+-*handler: DatabaseHandler
+-role,email,name: string
++LoginSystem(*db : DatabaseHandler)
++loginLoop(): void
++loginAction(): void
++resetPassword(): void
++checkUserPresent(&enteredEmail: const string): bool
++matchPassword(&enteredEmail: const string, &enteredPassword: const string): bool
++getNameAndRoleFromDb(): coid
++getRole(): string
++getName(): string
++getEmail(): string
++resetLoginSystem(): void
+}
+
+frame user-management{
+
+frame menus{
+
+Menu o- - - DatabaseHandler
+class Menu{
+-role,name,email: string
+-*handler: DatabaseHandler
++Menu(*db: DatabaseHandler, &role: const string)
++Menu(*db: DatabaseHandler, &nRole: const string, &email: const string, &name: const string): void
++clerkMenu(&clerkFunctions: ClerkFunctions): void
++receptionistMenu(&recp: ReceptionistFunctions): void
++adminMenu(*admin: AdminFunctions): void
++lawyerMenu(&lawyer: LawyerFunctions): void
++managerMenu(&manager: Manager):void
++menuSelector(): void
+
+}
+}
+
+frame user-functions{
+Menu <- - AdminFunctions
+Menu <- - ReceptionistFunctions
+Menu <- - ClerkFunctions
+Menu <- - LawyerFunctions
+Menu <- - Manager
+AdminFunctions o- - DatabaseHandler
+ReceptionistFunctions o- - DatabaseHandler
+ClerkFunctions o- - DatabaseHandler
+Manager o- - DatabaseHandler
+LawyerFunctions o- - DatabaseHandler
+
+class AdminFunctions{
+-*handler: DatabaseHandler
++AdminFunctions(*db: DatabaseHandler) explicit
++editLawFirmInfo(): void
++editUser(): void
++deleteUser(): void
++newUser(): void
++rolesSelectionMenu(): static string
++setEmailServerCredentials() : void
+}
+class ClerkFunctions{
+-*handler: DatabaseHandler
+-*caseFileManagement: CaseFileManagement
++ClerkFunctions(*db: DatabaseHandler)
+~+ClerkFunctions()
++editCaseData(): void
++listUpcomingCases(): void
++displayCaseInfo(): void
++displayCasesForALawyer(): void
++newAppointment(): void
++editAppointment(): void
++deleteAppointment(): void
+}
+
+class ReceptionistFunctions{
+-*handler: DatabaseHandler
++ReceptionistFunctions(*db: DatabaseHandler)
++newCaseFile(): void
++updateCaseFileInfo(): void
++displayCaseStatus(): void
++newAppointment(): void
++displayAppointments(); void
++editAppointment(): void
++deleteAppointment(): void
++displayAvailableSlots(): void
+
+}
+Manager - - -|>LawyerFunctions
+class Manager{
+-*handler: DatabaseHandler
+-name: string
+-email:string
++Manager(*db : DatabaseHandler, &lEmail,&lName : const string)
++casesMenu() override : void
++displayCaseByDepartment():void
++changeLawyerAssignment():void
++setCaseDepartment():void
++firmWideCaseMenu():void
+}
+
+class LawyerFunctions{
+-*handler : DatabaseHandler
+-*caseFileManagement : CaseFileManagement
+-name: string
++LawyerFunctions(*db : DatabaseHandler, lEmail : string, lName : string)
++~LawyerFunctions()
++displayMyCases(): void
++changeCaseStatus(): void
++setNewCourseOfAction() : void
++displayCaseFileInfo(): void
++editCaseFileInfo() : void
++displayMyAppointments():void
++editAppointments():void
++caseMenu():virtual void
+}
+}
+}
+
+
+
+frame caseFile {
+CaseFileManagement o- - DatabaseHandler
+LawyerFunctions *- - CaseFileManagement
+class CaseFileManagement{
+-opt: string
+*handler : DatabaseHandler
++newCase():void
++editCaseData():void
++display():void
++updateCaseStatus():void
++assignCaseToALawyer():void
++setNewCourseOfAction():void
++displayCaseInfo(): void
++displayCaseInfo(caseNumber: long int):void
++displayCaseStatus():void
++displayCasesForAParticularLawyer():void
++listUpcomingCases() : void
+}
+
+class caseFileAttributes{
++department:string
++claimantName:string
++defendantName:string
++district:string
++previousHearingDate:string
++nextHearingDate:string
++judgeName:string
++courtName:string
++caseNumber:string
++lawyerNAme:string
++caseStatus:string
++lawyerIdNumber:string
++nextCourseOfAction:string
++caseFileAttributes() : void
++display() const : void
+}
+}
+Appointment o- - DatabaseHandler
+class Appointment{
+-*handler: DatabaseHandler
+-ClientName:string
+-ClientEmail:string
+-LawyerEmail:string
++AppointmentFunctions (*db: DatabaseHandler)
++new_Appointment():void
++Display_Appointment():void
++DisplayAppointmentForALawyer(): void
++edit_Appointment():void
++DeleteAppointment():void
++DisplayAvailableSlotsForLawyer():void
++DisplayAvailableSlotsOverall():void
+}
+EmailFunctions <- - DatabaseHandler
+class EmailFunctions{
+-hostname : string
+-sendersEmail : string
+-password : string
+-senderName : string
+-port: int
+-msg : MailMessage
++EmailFunctions()
++loadCredentials(DatabaseHandler *db) : void
++sendEmail(&recipientEmail: const string, &recipientName : const string, &subject : const string, &content : const string) : void
++sendTestEmail(&recipientEmail : const string) : bool
++checkCredentialsOk(&testHostname : const string, &testPassword : const string, testPort: int, &recieversEmail : const string) : void
+}
+
+class Date{
+- month,day,year,dateToday,currentMonth,currentYear : int
+- wDay, wDayToday : string
+-*locaTime : &appointmentNumber
+-checkLeapYear(year : int) : static bool
+-offsetDays(dday,mmonth,yyear : int) : int
+- revoffsetDays(offset,y,*d,*m : int) : void
+- addDays(d1,m1,y1,x,&dOut,&mOut,&yOut : int) : void
++ Date()
++ displayDate(): void
++ getDateInString() const : string
++&operator<<(&os : ostream, &d : Date) : friend ostream
++&operator>>(&is, &d : Date) : friend istream
+}
+
+@enduml
+
+@startuml
+skinparam classAttributeIconSize 0
+
+class Config{
+-*connection: MYSQL
+-checkConfigFileLocation : const string
+-databaseCredentialsFileLocation: string
+-checkConfigFile: fstream
+-databaseCredentialsFile: fstream
++Config()
++setupForFirstTime(): void
++loadDatabaseCredentials(&credentials: DbCredentials): void
++configured(): bool
+}
+
+frame Database{
+
+DbCredentials - -> Config
+DbCredentials - -* DatabaseHandler
+
+class DbCredentials{
++ hostname : string
++ username : string
++ password : string
++ database :  string
++ port : int
++ DbCredentials()
++ DbCredentials (&db: DbCredentials)
++ display(): void
+
+}
+
+class DatabaseHandler{
+-*connection: MYSQL
+-*res: MYSQL_RES
+-row: MYSQL_ROW
+-*instance: static DatabaseHandler
+-DatabaseHandler();
+-friend MYSQL
++credentials: DbCredentials
++createInstance(): static *DatabaseHandler
++makeConnection(): bool
++setCredentials(&cr: DbCredentials): void
++closeConnection(): void
++getLawFirmInfo(lawFirmInfo &info)
++editLawFirmInfo(&info: LawFirmInfo): void
++checkTableIsEmpty(tableName: string) : bool
++deleteAllDataInTable(tableName: string): void
++reconnect(): void
++executeQuery(&query: string): MYSQL_RES*
++executeQuery(&query: string, &res: MYSQL_RES): void
++checkUserNameAndPassword(&email: const string, &pwd: const string): bool
++getUserNameAndRole(&name : string, &role string, &email : string) : void
++checkUserExists(&email : const string) : bool
++checkUserWithRoleExists (&email : const string, &role : const string) : bool
++updateUsersTable(&columnToUpdate : const string, &newDataForColumn: const string, &whereEmail : const string): void
++ deleteUser(&email: const string): void
++addNewUser(&name : const string, &password : const string, &email : const string, &role : const string): void
++newCase(CaseFileAttributes &details): long int
++editCaseData(const string &columnToEdit, const string &newData, long caseNumber):void
++updateCaseData(&columnToEdit : cosnt string, &newData : const string, caseNumber : long int)
++updateCaseStatus(const string &caseStatus, long int caseNumber):void
++assignCaseToALawyer(const string &lawyerName, long caseNumber):void
++setNewCourseOfAction(const string &nextCourseOfAction, long caseNumber):void
++checkCaseExists(long int caseNumber):bool
++getCaseFileInfo(caseNumber : int, &caseDetails : CaseFileAttributes) : void
++getDataForOneColumn(&column : const string, caseNumber : long int) : string
++displayCasesForAParticularLawyer(&lawEmail : const string) : void
++listUpcomingCases() : void
++listCasesByDepartment(&department: const string) : void
++getEmailServerCredentials(string &hostname, string &sendersEmail, string &password, string &senderName, int &port) : void
++setEmailServerCredentials(const string &hostname, const string &sendersEmail, const string &password,const string &senderName, const int &port) : void
++displayAvailableSlots(const string &lawyerEmail) : void
++checkSlotAvailable(const string &slotId) : bool
++bookSlot(const string &slotID, const string& clientEmail, const string &clientName, const string &caseNumber) : string
++getAppointmentDetails(const string &appointmentNumber, string &startTime,  string &endTime, string &date ) : void
++displayUpcomingAppointments() : void
++displayUpcomingAppointments(const string &lawyerEmail):void
++ getClientEmail(const string &appointmentNumber) : string
++deleteAppointment(const string &appointmentNumber): void
++displaySlots(): void
++createSlots() : void
++deleteSlot() : void
+}
+
+}
+LoginSystem o- - - DatabaseHandler
+
+class LoginSystem{
+-*handler: DatabaseHandler
+-role,email,name: string
++LoginSystem(*db : DatabaseHandler)
++loginLoop(): void
++loginAction(): void
++resetPassword(): void
++checkUserPresent(&enteredEmail: const string): bool
++matchPassword(&enteredEmail: const string, &enteredPassword: const string): bool
++getNameAndRoleFromDb(): coid
++getRole(): string
++getName(): string
++getEmail(): string
++resetLoginSystem(): void
+}
+
+frame user-management{
+
+frame menus{
+
+Menu o- - - DatabaseHandler
+class Menu{
+-role,name,email: string
+-*handler: DatabaseHandler
++Menu(*db: DatabaseHandler, &role: const string)
++Menu(*db: DatabaseHandler, &nRole: const string, &email: const string, &name: const string): void
++clerkMenu(&clerkFunctions: ClerkFunctions): void
++receptionistMenu(&recp: ReceptionistFunctions): void
++adminMenu(*admin: AdminFunctions): void
++lawyerMenu(&lawyer: LawyerFunctions): void
++managerMenu(&manager: Manager):void
++menuSelector(): void
+
+}
+}
+
+frame user-functions{
+Menu <- - AdminFunctions
+Menu <- - ReceptionistFunctions
+Menu <- - ClerkFunctions
+Menu <- - LawyerFunctions
+Menu <- - Manager
+AdminFunctions o- - DatabaseHandler
+ReceptionistFunctions o- - DatabaseHandler
+ClerkFunctions o- - DatabaseHandler
+Manager o- - DatabaseHandler
+LawyerFunctions o- - DatabaseHandler
+
+class AdminFunctions{
+-*handler: DatabaseHandler
++AdminFunctions(*db: DatabaseHandler) explicit
++editLawFirmInfo(): void
++editUser(): void
++deleteUser(): void
++newUser(): void
++rolesSelectionMenu(): static string
++setEmailServerCredentials() : void
+}
+class ClerkFunctions{
+-*handler: DatabaseHandler
+-*caseFileManagement: CaseFileManagement
++ClerkFunctions(*db: DatabaseHandler)
+~+ClerkFunctions()
++editCaseData(): void
++listUpcomingCases(): void
++displayCaseInfo(): void
++displayCasesForALawyer(): void
++newAppointment(): void
++editAppointment(): void
++deleteAppointment(): void
+}
+
+class ReceptionistFunctions{
+-*handler: DatabaseHandler
++ReceptionistFunctions(*db: DatabaseHandler)
++newCaseFile(): void
++updateCaseFileInfo(): void
++displayCaseStatus(): void
++newAppointment(): void
++displayAppointments(); void
++editAppointment(): void
++deleteAppointment(): void
++displayAvailableSlots(): void
+
+}
+Manager - - -|>LawyerFunctions
+class Manager{
+-*handler: DatabaseHandler
+-name: string
+-email:string
++Manager(*db : DatabaseHandler, &lEmail,&lName : const string)
++casesMenu() override : void
++displayCaseByDepartment():void
++changeLawyerAssignment():void
++setCaseDepartment():void
++firmWideCaseMenu():void
+}
+
+class LawyerFunctions{
+-*handler : DatabaseHandler
+-*caseFileManagement : CaseFileManagement
+-name: string
++LawyerFunctions(*db : DatabaseHandler, lEmail : string, lName : string)
++~LawyerFunctions()
++displayMyCases(): void
++changeCaseStatus(): void
++setNewCourseOfAction() : void
++displayCaseFileInfo(): void
++editCaseFileInfo() : void
++displayMyAppointments():void
++editAppointments():void
++caseMenu():virtual void
+}
+}
+}
+
+
+
+frame caseFile {
+CaseFileManagement o- - DatabaseHandler
+LawyerFunctions *- - CaseFileManagement
+class CaseFileManagement{
+-opt: string
+*handler : DatabaseHandler
++newCase():void
++editCaseData():void
++display():void
++updateCaseStatus():void
++assignCaseToALawyer():void
++setNewCourseOfAction():void
++displayCaseInfo(): void
++displayCaseInfo(caseNumber: long int):void
++displayCaseStatus():void
++displayCasesForAParticularLawyer():void
++listUpcomingCases() : void
+}
+
+class caseFileAttributes{
++department:string
++claimantName:string
++defendantName:string
++district:string
++previousHearingDate:string
++nextHearingDate:string
++judgeName:string
++courtName:string
++caseNumber:string
++lawyerNAme:string
++caseStatus:string
++lawyerIdNumber:string
++nextCourseOfAction:string
++caseFileAttributes() : void
++display() const : void
+}
+}
+Appointment o- - DatabaseHandler
+class Appointment{
+-*handler: DatabaseHandler
+-ClientName:string
+-ClientEmail:string
+-LawyerEmail:string
++AppointmentFunctions (*db: DatabaseHandler)
++new_Appointment():void
++Display_Appointment():void
++DisplayAppointmentForALawyer(): void
++edit_Appointment():void
++DeleteAppointment():void
++DisplayAvailableSlotsForLawyer():void
++DisplayAvailableSlotsOverall():void
+}
+EmailFunctions <- - DatabaseHandler
+class EmailFunctions{
+-hostname : string
+-sendersEmail : string
+-password : string
+-senderName : string
+-port: int
+-msg : MailMessage
++EmailFunctions()
++loadCredentials(DatabaseHandler *db) : void
++sendEmail(&recipientEmail: const string, &recipientName : const string, &subject : const string, &content : const string) : void
++sendTestEmail(&recipientEmail : const string) : bool
++checkCredentialsOk(&testHostname : const string, &testPassword : const string, testPort: int, &recieversEmail : const string) : void
+}
+
+class Date{
+- month,day,year,dateToday,currentMonth,currentYear : int
+- wDay, wDayToday : string
+-*locaTime : &appointmentNumber
+-checkLeapYear(year : int) : static bool
+-offsetDays(dday,mmonth,yyear : int) : int
+- revoffsetDays(offset,y,*d,*m : int) : void
+- addDays(d1,m1,y1,x,&dOut,&mOut,&yOut : int) : void
++ Date()
++ displayDate(): void
++ getDateInString() const : string
++&operator<<(&os : ostream, &d : Date) : friend ostream
++&operator>>(&is, &d : Date) : friend istream
+}
+
+@enduml
+
+PlantUML version 1.2022.4(Sat Apr 09 18:29:17 PKT 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: Cp1252
+Language: en
+Country: US
+--></g></svg>

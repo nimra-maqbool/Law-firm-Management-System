@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="law_firm_case_management_system"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="law_firm_case_management_system">
+				<Option output="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/law_firm_case_management_system.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/x86_64-pc-cygwin"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include"/>
+					<Add directory="/usr/include"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/../../../../lib/../include/w32api"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 law_firm_case_management_system"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="law_firm_case_management_system/fast">
+				<Option output="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/law_firm_case_management_system.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/x86_64-pc-cygwin"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include"/>
+					<Add directory="/usr/include"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/../../../../lib/../include/w32api"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 law_firm_case_management_system/fast"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/c/Users/Waleed\ Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/Appointment_System/Appointment.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/Appointment_System/Appointment.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/case-file-management-system/CaseFile.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/case-file-management-system/CaseFile.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/case-file-management-system/caseFileAttributes.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/config/config.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/config/config.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/database/DatabaseHandler.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/database/DatabaseHandler.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/database/DbCredentials.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/email-system/EmailFunctions.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/email-system/EmailFunctions.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/include-headers/Date.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/include-headers/include-std.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/login-system/loginSystem.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/login-system/loginSystem.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/main.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Admin/AdminFunctions.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Admin/AdminFunctions.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Clerk/ClerkFunctions.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Clerk/ClerkFunctions.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Lawyer/LawyerFunctions.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Lawyer/LawyerFunctions.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Manager/Manager.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Manager/Manager.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Receptionist/ReceptionistFunctions.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-functions/Receptionist/ReceptionistFunctions.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-menus/menus.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/user-management/user-menus/menus.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

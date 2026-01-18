@@ -1,0 +1,290 @@
+@startuml
+'https://plantuml.com/class-diagram
+skinparam classAttributeIconSize 0
+
+class Config{
+-*connection: MYSQL
+-checkConfigFileLocation : const string
+-databaseCredentialsFileLocation: string
+-checkConfigFile: fstream
+-databaseCredentialsFile: fstream
++Config()
++setupForFirstTime(): void
++loadDatabaseCredentials(&credentials: DbCredentials): void
++configured(): bool
+}
+
+frame Database{
+
+DbCredentials --> Config
+DbCredentials --* DatabaseHandler
+
+class DbCredentials{
++ hostname : string
++ username : string
++ password : string
++ database :  string
++ port : int
++ DbCredentials()
++ DbCredentials (&db: DbCredentials)
++ display(): void
+
+}
+
+class DatabaseHandler{
+-*connection: MYSQL
+-*res: MYSQL_RES
+-row: MYSQL_ROW
+-*instance: static DatabaseHandler
+-DatabaseHandler();
+-friend MYSQL
++credentials: DbCredentials
++createInstance(): static *DatabaseHandler
++makeConnection(): bool
++setCredentials(&cr: DbCredentials): void
++closeConnection(): void
++getLawFirmInfo(lawFirmInfo &info)
++editLawFirmInfo(&info: LawFirmInfo): void
++checkTableIsEmpty(tableName: string) : bool
++deleteAllDataInTable(tableName: string): void
++reconnect(): void
++executeQuery(&query: string): MYSQL_RES*
++executeQuery(&query: string, &res: MYSQL_RES): void
++checkUserNameAndPassword(&email: const string, &pwd: const string): bool
++getUserNameAndRole(&name : string, &role string, &email : string) : void
++checkUserExists(&email : const string) : bool
++checkUserWithRoleExists (&email : const string, &role : const string) : bool
++updateUsersTable(&columnToUpdate : const string, &newDataForColumn: const string, &whereEmail : const string): void
++ deleteUser(&email: const string): void
++addNewUser(&name : const string, &password : const string, &email : const string, &role : const string): void
++newCase(CaseFileAttributes &details): long int
++editCaseData(const string &columnToEdit, const string &newData, long caseNumber):void
++updateCaseData(&columnToEdit : cosnt string, &newData : const string, caseNumber : long int)
++updateCaseStatus(const string &caseStatus, long int caseNumber):void
++assignCaseToALawyer(const string &lawyerName, long caseNumber):void
++setNewCourseOfAction(const string &nextCourseOfAction, long caseNumber):void
++checkCaseExists(long int caseNumber):bool
++getCaseFileInfo(caseNumber : int, &caseDetails : CaseFileAttributes) : void
++getDataForOneColumn(&column : const string, caseNumber : long int) : string
++displayCasesForAParticularLawyer(&lawEmail : const string) : void
++listUpcomingCases() : void
++listCasesByDepartment(&department: const string) : void
++getEmailServerCredentials(string &hostname, string &sendersEmail, string &password, string &senderName, int &port) : void
++setEmailServerCredentials(const string &hostname, const string &sendersEmail, const string &password,const string &senderName, const int &port) : void
++displayAvailableSlots(const string &lawyerEmail) : void
++checkSlotAvailable(const string &slotId) : bool
++bookSlot(const string &slotID, const string& clientEmail, const string &clientName, const string &caseNumber) : string
++getAppointmentDetails(const string &appointmentNumber, string &startTime,  string &endTime, string &date ) : void
++displayUpcomingAppointments() : void
++displayUpcomingAppointments(const string &lawyerEmail):void
++ getClientEmail(const string &appointmentNumber) : string
++deleteAppointment(const string &appointmentNumber): void
++displaySlots(): void
++createSlots() : void
++deleteSlot() : void
+}
+
+}
+LoginSystem o--- DatabaseHandler
+
+class LoginSystem{
+-*handler: DatabaseHandler
+-role,email,name: string
++LoginSystem(*db : DatabaseHandler)
++loginLoop(): void
++loginAction(): void
++resetPassword(): void
++checkUserPresent(&enteredEmail: const string): bool
++matchPassword(&enteredEmail: const string, &enteredPassword: const string): bool
++getNameAndRoleFromDb(): coid
++getRole(): string
++getName(): string
++getEmail(): string
++resetLoginSystem(): void
+}
+
+frame user-management{
+
+frame menus{
+
+Menu o--- DatabaseHandler
+class Menu{
+-role,name,email: string
+-*handler: DatabaseHandler
++Menu(*db: DatabaseHandler, &role: const string)
++Menu(*db: DatabaseHandler, &nRole: const string, &email: const string, &name: const string): void
++clerkMenu(&clerkFunctions: ClerkFunctions): void
++receptionistMenu(&recp: ReceptionistFunctions): void
++adminMenu(*admin: AdminFunctions): void
++lawyerMenu(&lawyer: LawyerFunctions): void
++managerMenu(&manager: Manager):void
++menuSelector(): void
+
+}
+}
+
+frame user-functions{
+Menu <-- AdminFunctions
+Menu <-- ReceptionistFunctions
+Menu <-- ClerkFunctions
+Menu <-- LawyerFunctions
+Menu <-- Manager
+AdminFunctions o-- DatabaseHandler
+ReceptionistFunctions o-- DatabaseHandler
+ClerkFunctions o--- DatabaseHandler
+Manager o-- DatabaseHandler
+LawyerFunctions o---- DatabaseHandler
+
+class AdminFunctions{
+-*handler: DatabaseHandler
++AdminFunctions(*db: DatabaseHandler) explicit
++editLawFirmInfo(): void
++editUser(): void
++deleteUser(): void
++newUser(): void
++rolesSelectionMenu(): static string
++setEmailServerCredentials() : void
+}
+class ClerkFunctions{
+-*handler: DatabaseHandler
+-*caseFileManagement: CaseFileManagement
++ClerkFunctions(*db: DatabaseHandler)
+~+ClerkFunctions()
++editCaseData(): void
++listUpcomingCases(): void
++displayCaseInfo(): void
++displayCasesForALawyer(): void
++newAppointment(): void
++editAppointment(): void
++deleteAppointment(): void
+}
+
+class ReceptionistFunctions{
+-*handler: DatabaseHandler
++ReceptionistFunctions(*db: DatabaseHandler)
++newCaseFile(): void
++updateCaseFileInfo(): void
++displayCaseStatus(): void
++newAppointment(): void
++displayAppointments(); void
++editAppointment(): void
++deleteAppointment(): void
++displayAvailableSlots(): void
+
+}
+Manager ---|>LawyerFunctions
+class Manager{
+-*handler: DatabaseHandler
+-name: string
+-email:string
++Manager(*db : DatabaseHandler, &lEmail,&lName : const string)
++casesMenu() override : void
++displayCaseByDepartment():void
++changeLawyerAssignment():void
++setCaseDepartment():void
++firmWideCaseMenu():void
+}
+
+class LawyerFunctions{
+-*handler : DatabaseHandler
+-*caseFileManagement : CaseFileManagement
+-name: string
++LawyerFunctions(*db : DatabaseHandler, lEmail : string, lName : string)
++~LawyerFunctions()
++displayMyCases(): void
++changeCaseStatus(): void
++setNewCourseOfAction() : void
++displayCaseFileInfo(): void
++editCaseFileInfo() : void
++displayMyAppointments():void
++editAppointments():void
++caseMenu():virtual void
+}
+}
+}
+
+
+
+frame caseFile {
+CaseFileManagement o-- DatabaseHandler
+LawyerFunctions *-- CaseFileManagement
+class CaseFileManagement{
+-opt: string
+*handler : DatabaseHandler
++newCase():void
++editCaseData():void
++display():void
++updateCaseStatus():void
++assignCaseToALawyer():void
++setNewCourseOfAction():void
++displayCaseInfo(): void
++displayCaseInfo(caseNumber: long int):void
++displayCaseStatus():void
++displayCasesForAParticularLawyer():void
++listUpcomingCases() : void
+}
+
+class caseFileAttributes{
++department:string
++claimantName:string
++defendantName:string
++district:string
++previousHearingDate:string
++nextHearingDate:string
++judgeName:string
++courtName:string
++caseNumber:string
++lawyerNAme:string
++caseStatus:string
++lawyerIdNumber:string
++nextCourseOfAction:string
++caseFileAttributes() : void
++display() const : void
+}
+}
+Appointment o-- DatabaseHandler
+class Appointment{
+-*handler: DatabaseHandler
+-ClientName:string
+-ClientEmail:string
+-LawyerEmail:string
++AppointmentFunctions (*db: DatabaseHandler)
++new_Appointment():void
++Display_Appointment():void
++DisplayAppointmentForALawyer(): void
++edit_Appointment():void
++DeleteAppointment():void
++DisplayAvailableSlotsForLawyer():void
++DisplayAvailableSlotsOverall():void
+}
+EmailFunctions <-- DatabaseHandler
+class EmailFunctions{
+-hostname : string
+-sendersEmail : string
+-password : string
+-senderName : string
+-port: int
+-msg : MailMessage
++EmailFunctions()
++loadCredentials(DatabaseHandler *db) : void
++sendEmail(&recipientEmail: const string, &recipientName : const string, &subject : const string, &content : const string) : void
++sendTestEmail(&recipientEmail : const string) : bool
++checkCredentialsOk(&testHostname : const string, &testPassword : const string, testPort: int, &recieversEmail : const string) : void
+}
+
+class Date{
+- month,day,year,dateToday,currentMonth,currentYear : int
+- wDay, wDayToday : string
+-*locaTime : &appointmentNumber
+-checkLeapYear(year : int) : static bool
+-offsetDays(dday,mmonth,yyear : int) : int
+- revoffsetDays(offset,y,*d,*m : int) : void
+- addDays(d1,m1,y1,x,&dOut,&mOut,&yOut : int) : void
++ Date()
++ displayDate(): void
++ getDateInString() const : string
++&operator<<(&os : ostream, &d : Date) : friend ostream
++&operator>>(&is, &d : Date) : friend istream
+}
+
+@enduml

@@ -1,0 +1,6 @@
+# ninja log v5
+42	1649	1652968424655566400	CMakeFiles/law_firm_case_management_system.dir/database/databaseAttributes.cpp.o	b85bcb7c7d6ed5fe
+1	1699	1652968424715551500	CMakeFiles/law_firm_case_management_system.dir/main.cpp.o	49d7f9d7632720cd
+115	1780	1652968424805485500	CMakeFiles/law_firm_case_management_system.dir/database/DatabaseHandler.cpp.o	59e9953a9eeb737c
+75	1799	1652968424805485500	CMakeFiles/law_firm_case_management_system.dir/config/config.cpp.o	7832c73ba43a894
+1800	2239	1652968425205309800	law_firm_case_management_system.exe	5547f15893ce8374

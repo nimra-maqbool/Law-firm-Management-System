@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="law_firm_case_management_system" type="CMakeRunConfiguration" factoryName="Application" singleton="false" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="true" PASS_PARENT_ENVS_2="true" PROJECT_NAME="law_firm_case_management_system" TARGET_NAME="law_firm_case_management_system" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="law_firm_case_management_system" RUN_TARGET_NAME="law_firm_case_management_system">
+    <method v="2">
+      <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+    </method>
+  </configuration>
+</component>
